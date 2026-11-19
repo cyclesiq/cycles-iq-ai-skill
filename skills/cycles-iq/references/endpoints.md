@@ -103,9 +103,9 @@ for projection, CRSI tuning or a composite.
 | `cycleLength` | Period in bars |
 | `amplitude` | Size of the wave in the units of your values |
 | `strength` | Raw spectral weight, **not a percentage**. Compare peaks with each other |
-| `bartelsValue` | Statistical significance of the cycle (higher = more significant) |
+| `bartelsValue` | The Bartels score, a filter up front: it filters out what chance alone could have made. It does not say that a cycle can be trusted |
 | `dominantRank` | 1 = most dominant, 0 = unranked. Needs `dominantPeakFinder` and a PRO-level key, otherwise 0 (the answer's `dominantPeakFinder` says why) |
-| `stabilityScore` | 0–1, consistency of amplitude and phase over time. Needs `useStability` (every plan), otherwise 0 |
+| `stabilityScore` | 0–1, how steadily the cycle has kept its timing lately. Needs `useStability` (every plan), otherwise 0 |
 | `avgPhaseStatus`, `avgPhaseScore`, `avgPhase`, `minBarNum` | Average phase group: phase fitted across all repetitions. `minBarNum` = bar index of a trough |
 | `phaseStatus`, `phaseScore`, `phase`, `minBarNumCurrent` | Current phase group: phase fitted to the recent bars only |
 | `cyclesBack`, `avgPhaseTotalBars` | How much history the phase fit used |
@@ -123,7 +123,7 @@ Never mix the two phase groups; see `phase-guide.md`.
 
 **POST** `/api/cycles/CycleExplorer`
 
-The single dominant cycle within a length window, with its current phase and a forward projection.
+One cycle within a length window, with its current phase and a forward projection.
 
 **Use it when** you need the projection of one cycle: give a narrow length window around it and read where
 it stands and which turn, the top or the low, comes next. Use the next turn only, as a window in time.

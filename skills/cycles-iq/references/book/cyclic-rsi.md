@@ -38,4 +38,6 @@ Set the cyclic RSI to a market's dominant cycle and read its line, bands and sta
 - "Loud and soft": why the bands remember two cycles.
 - "Hearing the phrase end": the states, also on two real markets.
 - "When melody and bass drift apart": a real divergence.
+- "It plays in time" and "Try it yourself": the one number the indicator takes.
+- "What it does not do": its limits.
 - "Hearing the music": the same recipe for any indicator.

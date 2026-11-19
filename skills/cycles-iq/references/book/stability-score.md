@@ -41,3 +41,4 @@ With the Stability Score an assistant decides whether a cycle the engine found i
 - "How the score works"
 - "Four cycles, four scores"
 - "It is all about timing"
+- "Which phase to project with"

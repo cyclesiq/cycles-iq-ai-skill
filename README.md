@@ -52,6 +52,7 @@ first-run.md                     the first run, with four questions
 first-look.md                    the run without questions
 skills/cycles-iq/
 ├── SKILL.md                     where to start, the rules, how to call the engine, the index
+├── first-run.md, first-look.md  the same two files, for an assistant that has only this folder
 └── references/
     ├── api.md                   supplying data, plans and limits, MCP, routes, answers, pitfalls
     ├── endpoints.md             every public route

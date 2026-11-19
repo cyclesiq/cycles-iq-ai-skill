@@ -70,7 +70,7 @@ The number of entries in each array is the count per phase. Each entry (`CycleCo
 | `currentPhaseScore`, `currentPhaseStatus` | The current phase, fitted to the recent bars: for reading and timing the cycle, not part of the vote. `null` / empty when the cycle has none. |
 | `phaseScore` | The same number as `avgPhaseScore` (the older name, kept) |
 | `strength` | The cycle's weight in the spectrum: a raw number, not a percentage; compare the cycles with each other |
-| `stabilityScore` | 0–1, consistency of amplitude and phase |
+| `stabilityScore` | 0–1, how steadily the cycle has kept its timing lately |
 | `rank` | The Rank of the peak (1 = the peak that stands out most in the spectrum), 0 = unranked |
 | `cycleQuality` | 0–1: 60% stability + 40% rank (rank 1 = 1.0, rank 2 = 0.8, … rank 5 = 0.2); the stability alone without a rank |
 | `contribution` | `cycleQuality` × `strength`: what this cycle adds to `bullishConsensus` or `bearishConsensus` |

@@ -19,9 +19,9 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
 
 ## Where to start
 
-- The user says "read first-run.md", or is new to this: follow `first-run.md` at the root of this repository.
-  It asks four short questions and takes the user through one market.
-- The user names a market and wants no questions: follow `first-look.md` at the root.
+- The user says "read first-run.md", or is new to this: follow `first-run.md`, next to this file (the same file
+  lies at the root of the repository). It asks four short questions and takes the user through one market.
+- The user names a market and wants no questions: follow `first-look.md`, next to this file.
 - Any other question about cycles: apply the rules below, call the engine as `references/api.md` says, and
   open the reference of the chapter concerned (the table at the end).
 
@@ -54,14 +54,18 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
    the Topping and the Falling cycles, the bullish camp the Bottoming and the Rising ones. A cycle joins the
    bearish camp shortly before its top and stays there through its decline. It joins the bullish camp shortly
    before its low and stays there through its rise. Within 20 the score is quiet: the cycles disagree and the
-   trend is likely to go on. Up to 60 it is leaning. Beyond 60 it is strong.
+   trend is likely to go on. Up to 60 it is leaning. Beyond 60 it is strong. The book also calls a score loud.
+   Its reading of a loud score is meant for a strong one, beyond 60 and better around 80. Read the consensus
+   that comes along with the scan, so that it votes on the cycles of your list. The consensus route on its own
+   scans with its own defaults (a Bartels gate of 10, lengths from 15 to 400) and can give another score.
 10. **Read a strong score against price.** A strong negative score says that the tops of the cycles are here or
     behind, and a strong positive score says the same of their lows. If price has not turned yet, a turn is
     forming. If price is already moving with the score, the score confirms that move and announces no new turn.
 11. **A window, a floor or a ceiling.** A strong score opens a window in which a floor or a ceiling forms. It
     names no day. Expect no turn when a market first enters the window.
 12. **The trigger is price.** First the condition: a strong score. Then the trigger: the moment the cyclic RSI
-    comes back inside its band. The score and the channels are conditions. They are never the trigger.
+    comes back inside its band, the states `BullExit` and `BearExit` that the consensus reports. The score and
+    the channels are conditions. They are never the trigger.
 13. **No turn is a signal to buy or to sell.** Speak of the conditions for a turn and of its window. Give no
     advice on buying, selling, holding, position size, stops, exits or price targets. If the user asks for one,
     say in one sentence that the book and its tools do not do that.
@@ -70,8 +74,9 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
 15. **Write it down first.** End an analysis with a note for the user's journal: the date, the market and the
     window, the dominant cycle, the window of its next turn, and what will count as a hit. The note is scored
     after the window has passed.
-16. **Know the limits.** Cycles fail more often on currency markets. The count of the Bitcoin chapter is
-    Bitcoin's own. The cyclic channels are new. The engine measures, and the reading is the user's.
+16. **Know the limits.** The book advises against cycles on currency markets: they fail there more often. Say
+    so before a run on a currency pair. The count of the Bitcoin chapter is Bitcoin's own. The cyclic channels
+    are new. The engine measures, and the reading is the user's.
 
 ## Calling the engine
 
@@ -80,6 +85,22 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
   key in a chat, and never write it into a file that is shared.
 - The full guide is `references/api.md`: how to supply data, the plans and their limits, the routes, the
   answers and the pitfalls.
+- **Which markets an account can open by id can change.** Try the id as `first-run.md` says under "Where the
+  closes come from". If the engine answers that the market is not open to this account, say so in one sentence
+  and ask the user for their own daily closes as a file. Store them as a dataset and scan that. The list of
+  what is open today is `markets-open.md` in the companion repository, github.com/whentotrade/cycles-book-companion.
+- **If the engine returns no Rank** (every `dominantRank` is 0 and the answer says the ranking was skipped), the
+  plan does not include the ranking. Say so. Name no dominant cycle, and do not take the strongest in its place.
+
+| The step | The MCP tool | The REST route |
+|---|---|---|
+| scan a series for cycles | `cycle_scanner` | `POST /api/cycles/CycleScanner` |
+| the projection of one cycle, its next turn | `cycle_explorer` | `POST /api/cycles/CycleExplorer` |
+| the Cycle Consensus Score on its own | `consensus_score` | `POST /api/CycleConsensus/calculate` |
+| the cyclic RSI | `cyclic_rsi` | `POST /api/DSP/CRSI` |
+| store the user's closes, list them | `store_dataset`, `list_datasets` | `PUT /api/datasets/<name>`, `GET /api/datasets` |
+| find a market's id | `search_symbols` | `GET /api/data/SearchSymbols` |
+| what the account allows | `my_limits` | `GET /api/me/limits` |
 
 | The book says | The engine returns |
 |---|---|

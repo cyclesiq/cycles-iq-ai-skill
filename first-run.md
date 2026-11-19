@@ -69,6 +69,7 @@ The engine has two feeds of markets that are free for every account. You give th
 - The symbol search does not list this feed. Build the id from the ticker and give it to the scan. If the scan answers that there is no market data under this id, the ticker is wrong or the market is not there. Then ask the reader for the ticker as Yahoo Finance shows it, once.
 - If the reader gave a name and you are not sure of the ticker, say the ticker you will use before you scan.
 - For a future, say that the series is a continuous one, put together from one delivery month after the other, so its older closes are not the closes of today's contract.
+- For a currency pair, say first that the book advises against cycles on currency markets: they fail there more often. Go on if the reader still wants the run.
 - For a coin: it has a close on every day of the week. So 1,200 bars are a little over three years, a month is 30 bars, and the dates of a projection are off unless you count in calendar days.
 
 **2. Series that do not trade: the feed FDS.** This is FRED, the data service of the Federal Reserve Bank of St. Louis: spot prices, interest rates, the dollar index, economic series. Use it when the reader names one of these, or name FRED.

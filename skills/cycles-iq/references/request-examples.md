@@ -29,7 +29,7 @@ curl -H "X-API-Key: $KEY" -H "Content-Type: application/json" \
 # ... then analyse it by name (no body); -i shows the X-Dataset-* headers
 curl -i -H "X-API-Key: $KEY" -X POST "$API/api/cycles/CycleScanner?datasetid=MYSERIES&maxbars=1200"
 curl -H "X-API-Key: $KEY" -X POST \
-     "$API/api/cycles/CycleExplorer?datasetid=MYSERIES&minCycleLength=30&maxCycleLength=200&plotForward=50"
+     "$API/api/cycles/CycleExplorer?datasetid=MYSERIES&minCycleLength=75&maxCycleLength=85&plotForward=50"
 
 # Append new bars later
 curl -H "X-API-Key: $KEY" -H "Content-Type: application/json" \
@@ -97,8 +97,8 @@ bars = [{"dateUnix": d, "close": c} for d, c in zip(dates, closes)]
 call("PUT", "/api/datasets/MYSERIES", json=bars)
 
 r = call("POST", "/api/cycles/CycleExplorer",
-         params={"datasetid": "MYSERIES", "minCycleLength": 30,
-                 "maxCycleLength": 200, "plotForward": 50})
+         params={"datasetid": "MYSERIES", "minCycleLength": int(dominant["cycleLength"]) - 5,
+                 "maxCycleLength": int(dominant["cycleLength"]) + 5, "plotForward": 50})
 window = {h: r.headers.get(h) for h in ("X-Dataset-Bars", "X-Dataset-First", "X-Dataset-Last")}
 explorer = r.json()
 print(explorer["length"], explorer["phase_status"], explorer["nexttop"], explorer["nextlow"], window)
@@ -163,7 +163,8 @@ await call("PUT", "/api/datasets/MYSERIES", {
   body: dates.map((d, i) => ({ dateUnix: d, close: closes[i] })),
 });
 const res = await call("POST", "/api/cycles/CycleExplorer", {
-  params: { datasetid: "MYSERIES", minCycleLength: 30, maxCycleLength: 200, plotForward: 50 },
+  params: { datasetid: "MYSERIES", minCycleLength: Math.round(dominant.cycleLength) - 5,
+            maxCycleLength: Math.round(dominant.cycleLength) + 5, plotForward: 50 },
 });
 console.log(res.headers.get("X-Dataset-Last"), await res.json());
 
@@ -227,7 +228,7 @@ var bars = dates.Zip(closes, (d, c) => new { dateUnix = d, close = c });
 await Send(() => new HttpRequestMessage(HttpMethod.Put, "/api/datasets/MYSERIES") { Content = JsonContent.Create(bars) });
 
 var exRes = await Send(() => new HttpRequestMessage(HttpMethod.Post,
-    "/api/cycles/CycleExplorer?datasetid=MYSERIES&minCycleLength=30&maxCycleLength=200&plotForward=50"));
+    "/api/cycles/CycleExplorer?datasetid=MYSERIES&minCycleLength=75&maxCycleLength=85&plotForward=50"));
 Console.WriteLine(exRes.Headers.GetValues("X-Dataset-Last").First());
 
 // 3. Consensus: object body

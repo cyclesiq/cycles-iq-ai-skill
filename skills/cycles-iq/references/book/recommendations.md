@@ -40,12 +40,13 @@ The author's fourteen rules in order of use. They make a decision measurable but
 
 ## Reading the numbers
 - Stability Score: 0.5 and above, steady enough to project. 0.4 to 0.5, use with care and seek confirmation. Below 0.4, leave it alone. *Why: the book, "Which cycle to trust".*
-- Cycle Consensus Score: within plus or minus 20, quiet, the trend likely continues. Beyond it, loud: negative says the cycles' tops are here or behind, positive the same of their lows. The author's bar for attention: above 60, better around 80. Against price: if price has not turned yet, a turn is forming. If price already moves with the score, it confirms that move and announces no new turn. *Why: the book, "When the cycles agree".*
+- Cycle Consensus Score: within plus or minus 20, quiet, the trend likely continues. Beyond it the score is loud, but the author's bar for attention sits far above: above 60, better around 80. A loud negative score says the cycles' tops are here or behind, a loud positive score the same of their lows. Against price: if price has not turned yet, a turn is forming. If price already moves with the score, it confirms that move and announces no new turn. *Why: the book, "When the cycles agree".*
 
 ## Warnings
 - The rules stop where a position begins: no advice on holding, exits or position size. *Why: the book, the opening of the chapter.*
 - Cyclic RSI: check whether the tool asks for the full cycle length or half.
 
 ## Read in the book
+- "Before the scan", "Which cycle to trust", "Use the length", "When the cycles agree", "Project", "Keep the record": the reasons for the rules.
 - "Three rules on one evening": a live example of the rules.
 - "Understand the rhythm": what the rules cannot hand over.
