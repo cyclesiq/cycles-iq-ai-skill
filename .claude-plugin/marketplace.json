@@ -1,0 +1,14 @@
+{
+  "name": "cycles-iq-ai-skill",
+  "owner": {
+    "name": "Lars von Thienen"
+  },
+  "plugins": [
+    {
+      "name": "cycles-iq",
+      "source": "./skills/cycles-iq",
+      "description": "Cycle analysis with the Cycles IQ engine, read by the rules of the book: scan a series for cycles, find the dominant cycle, judge it by the Bartels score, the Rank and the Stability Score, give the window of its next turn, read the Cycle Consensus Score and the cyclic RSI. Works through the REST API and the MCP server.",
+      "version": "0.9.0"
+    }
+  ]
+}

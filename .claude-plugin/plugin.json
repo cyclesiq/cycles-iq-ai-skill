@@ -1,0 +1,5 @@
+{
+  "name": "cycles-iq-ai-skill",
+  "description": "The Cycles IQ AI skill: how to use the Cycles IQ engine (api.cyclesiq.com, REST and MCP) and how to read its numbers by the rules of Lars von Thienen's book on market cycles",
+  "version": "0.9.0"
+}

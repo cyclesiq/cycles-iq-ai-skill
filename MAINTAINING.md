@@ -1,0 +1,52 @@
+# Maintaining the Cycles IQ AI skill
+
+One skill, two halves, three sources. This page says where each part comes from and what is open before the
+repository goes public. Set up on 19 Nov 2026.
+
+## The parts and their sources
+
+| Part | Files | Source | How to refresh |
+|---|---|---|---|
+| The rules and the index | `skills/cycles-iq/SKILL.md` | written here | by hand, when a rule of the book changes |
+| The API half | `skills/cycles-iq/references/api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`, `crsi-signals.md` | the public API skill `whentotrade/cycle-api-skill`, version 1.0.14 (`api.md` is its `SKILL.md` without the frontmatter) | when the API releases: take the changed passages over by hand and keep the differences listed below |
+| The book half | `skills/cycles-iq/references/book/*.md` | the book's chapters, distilled in the book folder (`/book-skill` there) | run `/book-skill` in the book folder, then its `sync_cycles_iq.py` |
+| The first run | `first-run.md`, `first-look.md` | written for the chapter "What you can do next", tested on the live MCP connection on 13 to 15 Nov 2026; this repository is their home now | by hand; test every change on the live connection |
+
+## Where the API half differs from the public API skill 1.0.14
+
+The book's rules win where the two differed. Changed on 19 Nov 2026:
+
+- **The dominant cycle** is chosen by the Rank and the Stability Score (ranked 1, unless below 0.4), never by
+  strength: the workflows in `api.md`, the reading note in `endpoints.md`, the examples in three languages.
+- **No Rank is no Rank:** where the ranking did not run, the text no longer says "rank by strength".
+- **The Bartels score** is called a filter up front, not "statistical significance".
+- **A projection** is read for the next turn only, as a window in time.
+- **The consensus:** the introduction, "How to read the score" and "Rules for use" of `consensus-guide.md` are
+  rewritten on the book's reading (a window, a floor or a ceiling; read against price; quiet within 20, leaning up to
+  60, strong beyond). Out: "The Predictive Edge", "Use Cases by Analyst Type", "Validation Summary" with their
+  test numbers and their words on entries, exits and hedging.
+- **The cyclic RSI's value** from -3 to +3 is described by its bands, not as bearish to bullish.
+- **The examples** scan 30 to 400 bars on 1,200 bars, with the stability scores and the ranking switched on.
+- **The pointer to the cycle-tools skill set** is out.
+
+## Open before the repository goes public
+
+1. **Which markets are free.** `first-run.md` and `first-look.md` say that the feeds YFI and FDS are open to every
+   account. That is the planned state. Today `api.md` says the truth of the live API: market data by id needs the
+   feature `MarketDataAccess`. Test with a free account and make the three files say the same.
+2. **The Rank on the free plan.** `api.md` says that the ranking of the dominant peaks needs the PRO features (the
+   trial, Pay as you go, Scale). The book's free plan keeps the cycle analysis, and its rule for the dominant cycle
+   needs the Rank. Settle it in the product, then here.
+3. **The length of the cyclic RSI inside the consensus.** The consensus route gives the cyclic RSI half its source
+   cycle as the length, so its RSI runs over a quarter of that cycle. `crsi-signals.md` calls this the consensus's own
+   setting. Confirm that it is intended.
+4. **The licence.** Today: MIT for the API half, CC BY 4.0 for the rules of the book. One licence for all of it would
+   be simpler.
+5. **The public API skill.** `whentotrade/cycle-api-skill` keeps working for its users. Decide whether it gets a
+   pointer to this skill, or is renamed into it.
+6. **A last test** on the live MCP connection with a fresh free account: both first-run files, and three questions
+   outside them.
+
+## Version
+
+0.9.0: prepared with the book's final reading copy of 19 Nov 2026. 1.0.0 is the version published with the book.
