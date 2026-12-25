@@ -1,6 +1,6 @@
 # The Cycle Consensus Score: let the cycles vote
 
-*From the book, chapter "The Cycle Consensus Score: let the cycles vote". source-hash 2e3c04130c80*
+*From the book, chapter "The Cycle Consensus Score: let the cycles vote". source-hash adbca4d1ea70*
 
 ## In short
 Lets an assistant read the Cycle Consensus Score and its camps: a window in time for a turn, not a signal.

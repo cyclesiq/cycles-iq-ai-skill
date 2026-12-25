@@ -1,6 +1,6 @@
 # When the RSI learned to keep the beat: the cyclic RSI
 
-*From the book, chapter "When the RSI learned to keep the beat: the cyclic RSI". source-hash b3e7103d8266*
+*From the book, chapter "When the RSI learned to keep the beat: the cyclic RSI". source-hash 5ed51a55cb79*
 
 ## In short
 Set the cyclic RSI to a market's dominant cycle and read its line, bands and states as a confirmation of what the cycles announce.

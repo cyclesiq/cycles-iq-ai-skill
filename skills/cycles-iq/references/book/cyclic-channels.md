@@ -1,6 +1,6 @@
 # Hurst's envelope rebuilt: dynamic cyclic channels
 
-*From the book, chapter "Hurst's envelope rebuilt: dynamic cyclic channels". source-hash cbc1db742c86*
+*From the book, chapter "Hurst's envelope rebuilt: dynamic cyclic channels". source-hash 4385f8cafde6*
 
 ## In short
 The channels add the price side to cycle timing: whether price has reached the place where the lows of several measured cycles meet. Read the convergence score and its stripes this way where the engine supplies them.

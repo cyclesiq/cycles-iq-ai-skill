@@ -1,6 +1,6 @@
 # The Cycle Scanner in short: how a cycle is measured
 
-*From the book, chapter "The Cycle Scanner in short: how a cycle is measured". source-hash bad9c92a4df7*
+*From the book, chapter "The Cycle Scanner in short: how a cycle is measured". source-hash f1c0b7c6758b*
 
 ## In short
 This chapter tells where the scanner's values come from. With it an assistant sets the window correctly and treats every listed cycle as a claim to judge.

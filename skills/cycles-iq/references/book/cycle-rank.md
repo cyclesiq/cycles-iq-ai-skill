@@ -1,6 +1,6 @@
 # What the eye sees in a spectrum (the Cycle Rank)
 
-*From the book, chapter "What the eye sees in a spectrum (the Cycle Rank)". source-hash 5c3f3601b09c*
+*From the book, chapter "What the eye sees in a spectrum (the Cycle Rank)". source-hash 8826a83a58c7*
 
 ## In short
 This chapter lets an assistant read the Rank next to the strength and choose the cycle to work with among those that pass the Bartels filter.

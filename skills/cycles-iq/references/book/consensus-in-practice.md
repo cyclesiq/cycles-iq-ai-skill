@@ -1,6 +1,6 @@
 # The morning before the move
 
-*From the book, chapter "The morning before the move". source-hash f9d1350282e7*
+*From the book, chapter "The morning before the move". source-hash 02e8462fd857*
 
 ## In short
 Lets an assistant read a loud Cycle Consensus Score as a window in which a floor or a ceiling forms, never as the day of a turn.

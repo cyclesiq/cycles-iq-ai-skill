@@ -1,6 +1,6 @@
 # Cycles in seconds: what a cycle is, and the trap
 
-*From the book, chapter "Cycles in seconds: what a cycle is, and the trap". source-hash f47f867e6c9d*
+*From the book, chapter "Cycles in seconds: what a cycle is, and the trap". source-hash 95f1f2dc8e36*
 
 ## In short
 Lets an assistant describe a cycle by its three numbers, speak of time instead of price, and treat a cycle that was only found and projected as not yet trusted.

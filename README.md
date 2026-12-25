@@ -22,6 +22,10 @@ If you want no questions:
 
 Put your own market in the place of the S&P 500.
 
+The engine analyzes the daily closes you bring. Your assistant will ask you for them: a dataset you have loaded in
+the Cycles IQ application, a file with a date and a close in every row, or another data connection of your assistant.
+Markets by their id need the feature market data, which an account gets on request.
+
 ## Connect your assistant to the engine
 
 The engine is reached through MCP, a standard that lets an AI assistant use an outside tool.

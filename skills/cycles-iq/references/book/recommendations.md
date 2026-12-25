@@ -1,6 +1,6 @@
 # My recommendations: how I apply it in financial markets
 
-*From the book, chapter "My recommendations: how I apply it in financial markets". source-hash 912a50ee2851*
+*From the book, chapter "My recommendations: how I apply it in financial markets". source-hash b3ddc55b17b9*
 
 ## In short
 The author's fourteen rules in order of use. They make a decision measurable but do not make it.

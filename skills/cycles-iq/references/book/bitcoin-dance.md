@@ -1,6 +1,6 @@
 # The Bitcoin dance: five steps up, three steps down
 
-*From the book, chapter "The Bitcoin dance: five steps up, three steps down". source-hash 2cccafe588e6*
+*From the book, chapter "The Bitcoin dance: five steps up, three steps down". source-hash 9972305511c5*
 
 ## In short
 This chapter stands apart. It shows how one rhythm was found by understanding one market: Bitcoin's nominal 200-day cycle, counted in steps on the model line, with the timing as a window.
@@ -22,11 +22,12 @@ This chapter stands apart. It shows how one rhythm was found by understanding on
 - Measured length: 180 to 231 days at the decision dates. It is one rhythm, breathing.
 - The window from the count: about one cycle wide. *Why: the book, "Looking for the clock".*
 - A fourth top: by the count, if the pattern repeats, a final leg is still outstanding. *Why: the book, "January 2025: the fifth beat, announced".*
+- A fifth top: by the count, if the pattern repeats, three troughs of the same cycle follow. *Why: the book, "The headlines".*
 
 ## Warnings
 - The count of five and three is Bitcoin's own. Do not carry it to another market. *Why: the book, "Summary".*
 - The scan derives the cycles. The measures of the other chapters play no part in the count, and a ranking fed with them alone might never find such a pattern. *Why: the book, "Looking for the clock".*
-- A historical pattern is not a forecast, and no top or trough of the count is a signal to buy or to sell. *Why: the book, "January 2023: the million dollar question".*
+- A historical pattern is not a forecast, and a count carried forward need not repeat. No top or trough of the count is a signal to buy or to sell. *Why: the book, "January 2023: the million dollar question" and "The headlines".*
 
 ## Read in the book
 - "Some got rich, many lost everything": why a chart alone cannot tell where a parabola ends.
@@ -34,5 +35,6 @@ This chapter stands apart. It shows how one rhythm was found by understanding on
 - "The evening of the four": the count, said in public before the fact.
 - "January 2023: the million dollar question": the three troughs.
 - "January 2025: the fifth beat, announced": the fifth top, announced ahead.
-- "Three runs, one length": the completed runs side by side.
+- "The headlines": the fifth top, and the road down said ahead.
+- "Three runs, one length": the completed runs side by side, and the third low of the road down.
 - "The question my host asked": analyzing and understanding.

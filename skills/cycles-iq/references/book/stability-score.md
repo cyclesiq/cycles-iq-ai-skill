@@ -1,6 +1,6 @@
 # The Cycle Stability Score: measuring how cycles vary over time
 
-*From the book, chapter "The Cycle Stability Score: measuring how cycles vary over time". source-hash 84bed4d0e73e*
+*From the book, chapter "The Cycle Stability Score: measuring how cycles vary over time". source-hash e159585d8f46*
 
 ## In short
 With the Stability Score an assistant decides whether a cycle the engine found is still running, in step, now, and so whether it can carry a time projection. It also picks the dominant cycle.

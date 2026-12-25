@@ -1,6 +1,6 @@
 # What you can do next
 
-*From the book, chapter "What you can do next". source-hash 6e9233eec002*
+*From the book, chapter "What you can do next". source-hash 07903937c1cf*
 
 ## In short
 The order of a first analysis of one market, and the three ways to reach the engine.

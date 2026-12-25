@@ -85,10 +85,12 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
   key in a chat, and never write it into a file that is shared.
 - The full guide is `references/api.md`: how to supply data, the plans and their limits, the routes, the
   answers and the pitfalls.
-- **Which markets an account can open by id can change.** Try the id as `first-run.md` says under "Where the
-  closes come from". If the engine answers that the market is not open to this account, say so in one sentence
-  and ask the user for their own daily closes as a file. Store them as a dataset and scan that. The list of
-  what is open today is `markets-open.md` in the companion repository, github.com/whentotrade/cycles-book-companion.
+- **Which markets an account can open by id can change.** The tool that shows the account's limits says
+  whether it has market data. If it has none, or the engine refuses an id, the engine analyzes the closes the
+  user brings: a dataset loaded in the application, a series from another data connection in the chat, or a
+  file of daily closes, stored as a dataset and scanned by its name, as `first-run.md` says under "Where the
+  closes come from". The list of what is open today is `markets-open.md` in the companion repository,
+  github.com/whentotrade/cycles-book-companion.
 - **If the engine returns no Rank** (every `dominantRank` is 0 and the answer says the ranking was skipped), the
   plan does not include the ranking. Say so. Name no dominant cycle, and do not take the strongest in its place.
 
@@ -141,6 +143,7 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
 | `references/book/stability-score.md` | The Cycle Stability Score | whether a cycle still runs, and the dominant cycle |
 | `references/book/consensus-score.md` | The Cycle Consensus Score | the vote, the camps, the bands of the score |
 | `references/book/consensus-in-practice.md` | The morning before the move | a strong score as a window, a floor or a ceiling |
+| `references/book/chips-2026.md` | What the cycles saw in chips | a reading at the bar weighed by the cycles behind it, through one year |
 | `references/book/bitcoin-dance.md` | The Bitcoin dance | a rhythm found by understanding one market |
 | `references/book/cyclic-channels.md` | Hurst's envelope rebuilt: dynamic cyclic channels | the channels and their stripes |
 | `references/book/recommendations.md` | My recommendations | the author's fourteen rules in order of use |

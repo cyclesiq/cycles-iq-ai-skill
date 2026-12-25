@@ -1,6 +1,6 @@
 # Before you trust a peak
 
-*From the book, chapter "Before you trust a peak". source-hash 8d36672f4cb7*
+*From the book, chapter "Before you trust a peak". source-hash 61510386aa4f*
 
 ## In short
 This chapter lets an assistant read the Bartels score as a filter and say what no score can tell. It also covers setting a projection and testing a calendar effect.

@@ -1,6 +1,6 @@
 # Better technical analysis with cycles
 
-*From the book, chapter "Better technical analysis with cycles". source-hash d193638e4f73*
+*From the book, chapter "Better technical analysis with cycles". source-hash 0e4ac8e41af2*
 
 ## In short
 This chapter lets an assistant turn the length of the dominant cycle into the length settings of standard indicators, and judge whether fixed bands still fit.
