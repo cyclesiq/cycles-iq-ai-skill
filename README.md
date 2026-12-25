@@ -53,7 +53,7 @@ The files are plain Markdown, so any assistant that loads skill files can use th
 
 ```
 first-run.md                     the first run, with four questions
-first-look.md                    the run without questions
+first-look.md                    the short run, one question at most
 skills/cycles-iq/
 ├── SKILL.md                     where to start, the rules, how to call the engine, the index
 ├── first-run.md, first-look.md  the same two files, for an assistant that has only this folder
