@@ -22,15 +22,19 @@ Call the tool that shows the account's limits once. It says whether the account 
 
 **1. The account has market data.** Find the market with the symbol search. The search returns several hits, from several feeds. Tell me the name and the id of the hit you will use, and ask if it is not plainly the market I mean (a search for "gold" also finds companies with gold in their name). The search does not list every market, and not every index. If it has no fitting hit, go on with 2. Give the id to the scan. The engine brings the closes up to date itself, and no prices pass through you.
 
-**2. The account has no market data, or the engine refuses the id.** This is the usual case for a free account. Do not try other ids. Tell me in one sentence that the engine analyzes the closes I bring, and ask which of these fits:
+**2. The account has no market data, or the engine refuses the id.** This is the usual case for a free account. Do not try other ids. The engine analyzes the closes I bring. Look for them in this order:
 
+- **A data tool in this chat.** Look at your own tools first. If one of them returns daily closes with their dates for this market, use it and do not ask. That can be a data connection such as the FRED connection of the Federal Reserve Bank of St. Louis (stock indices, oil, interest rates, exchange rates), any other market-data tool you have, or, if you can run code, the download of a whole file of daily closes from a data service. Tell me in one sentence which source and which series you take. The fetch is my own use of that service, under its terms.
 - **A dataset I have already loaded in the Cycles IQ application.** Ask for its name, or look it up with the tool that lists the account's datasets, and scan it by its name.
-- **Another data connection in this chat,** if I have one, for example the FRED connection of the Federal Reserve Bank of St. Louis (stock indices, oil, interest rates, exchange rates). Fetch the daily series there, under that service's own terms.
 - **A file of daily closes:** an export from my broker or my charting software, or a download, with a date and a close in every row, three years or more.
+
+If you have no data tool, say so in one sentence and ask me for the dataset or the file. If I have neither, tell me the short way: add a free data connection to this chat, for example FRED's, and ask again.
+
+Never take closes from memory, and never piece them together from the text of search results. Every close comes from a tool or a file, with its date. A cycle measured on invented or patchy closes is worth nothing.
 
 Then: keep the last 1,200 closes with their dates, oldest first, and leave out rows without a value. Store them with the connection's tool for storing a dataset, under a short name. That tool takes one bar after the other, each with its date as Unix seconds (the day at 00:00 UTC) and its close as the file has it. These are 1,200 dates to convert and one long call. If you can run code, convert the file with it and send the bars in one call. If you cannot run code, do not type the bars by hand: ask me to load the file as a dataset in the Cycles IQ application, and scan it by its name.
 
-Check what you stored. The answer gives the number of bars and the first and the last date. Read the last three bars back with the tool that reads a stored dataset, and compare the last close with the file. Scan the stored dataset by its name. A free account holds three stored datasets. If there is no room, ask which one to replace.
+Check what you stored. The answer gives the number of bars and the first and the last date. Read the last three bars back with the tool that reads a stored dataset, and compare the last close with the source. Scan the stored dataset by its name. A free account holds three stored datasets. If there is no room, ask which one to replace.
 
 **3. Say what kind of series it is.**
 
