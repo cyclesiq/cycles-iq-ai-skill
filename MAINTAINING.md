@@ -78,3 +78,15 @@ files. Both files gave the same dominant cycle, the same window of the next turn
 What the runs found is mended in the files (the projection's numbers, the states of the cyclic RSI in plain words,
 the check after storing, the note's sixth line) or asked of the product (the list above). Not tested: a fresh free
 account.
+
+**Later the same day, on Lars' word** (ask where the closes come from, the reader's own data first, FRED as one easy
+example; the closes as plain values; the day the analysis stands on in the first line): six more runs with the
+S&P 500 and the chip index. Three on the text before the change (a download by code, a stand-in for a data
+connection, the real FRED connection; each stored 1,200 bars, two of them typed by hand in one call of about 48,000
+characters). Three on the new text, without a code tool: the S&P 500 through the real FRED connection twice, and
+the chip index from a reader's own file with first-run.md. All went through with no failed call and nothing stored.
+The dominant cycle and the window of its next turn were the same in every run. The score moved with the number of
+closes: +100 on 1,129 closes, +80 on 1,200 and on 1,212. So the files ask for four years and ten months, about
+1,200 closes. Known limits without a code tool: the typed list is checked by the engine's count and by the last 60
+closes the projection sends back, not value by value; the date of the turn is counted by the assistant. Not tested:
+a fresh free account; an assistant of another maker.
