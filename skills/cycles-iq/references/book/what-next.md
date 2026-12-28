@@ -1,13 +1,13 @@
 # What you can do next
 
-*From the book, chapter "What you can do next". source-hash 07903937c1cf*
+*From the book, chapter "What you can do next". source-hash 7271b32f757d*
 
 ## In short
 The order of a first analysis of one market, and the three ways to reach the engine.
 
 ## Terms
 - **The application:** Cycles IQ, at app.cyclesiq.com, for the user. The account is free and asks for no payment details.
-- **The free plan:** for the first 30 days everything is open, the consensus score and the projection included. After that it stays for good, with the cycle analysis and the projection, without the consensus score and the watchlists.
+- **The free plan:** during the free trial everything is open, the consensus score and the projection included. After that it stays for good, with the cycle analysis and the projection, without the consensus score and the watchlists.
 - **The API:** for the developer, documented at api.cyclesiq.com/apidocs. The key is created in the application.
 - **The MCP connection:** for AI agents, at api.cyclesiq.com/mcp, signed in with the Cycles IQ account.
 

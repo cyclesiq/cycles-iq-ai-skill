@@ -47,8 +47,15 @@ The book's rules win where the two differed. Changed on 19 Nov 2026:
    be simpler.
 5. **The public API skill.** `whentotrade/cycle-api-skill` keeps working for its users. Decide whether it gets a
    pointer to this skill, or is renamed into it.
-6. **The consensus on the free plan.** The book says that the free plan, after the first 30 days, has no consensus
-   score. `api.md` lists no such limit for the Free plan. Make both say the same.
+6. **The consensus on the free plan.** The book says that the free plan, after the free trial, has no consensus
+   score. `api.md` lists no such limit for the Free plan. The product's side recommends to leave the consensus open
+   over the API and the connector (28 Dec 2026): the book promises less, nobody complains about more. So the two
+   may differ here on purpose; say it in one line when that is decided.
+   **The trial (28 Dec 2026):** 14 days, 60 calls a minute, 2,500 calls in all, for accounts from 30 December 2026;
+   the book names no number of days any more ("during your free trial"). `api.md` and `endpoints.md` carry the new
+   numbers from the product's brief of that day; the plan's label in the answers of `my_limits`, the stored datasets
+   and the streams of the trial are not checked against the live product yet. Check them once the change is live,
+   together with what the Free plan opens in the application.
 7. **Reading a strong score against price.** Settled on 25 Dec 2026: for the reader's own dataset the projected series
    carries the closes (tested); for a market by id the assistant asks the reader one question. A derived fact about
    price in the answers would make the question unnecessary; it is asked of the product.
