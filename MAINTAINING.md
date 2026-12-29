@@ -56,6 +56,13 @@ The book's rules win where the two differed. Changed on 19 Nov 2026:
    numbers from the product's brief of that day; the plan's label in the answers of `my_limits`, the stored datasets
    and the streams of the trial are not checked against the live product yet. Check them once the change is live,
    together with what the Free plan opens in the application.
+   **The Free plan as decided on 28 Dec 2026 (not live on 29 Dec; it goes live with the product's publish):** no
+   consensus score on Free on any way; the exact answers are in `api.md` under the table of plans, taken from the
+   product's text of 28 Dec 2026, and the two run files say what an assistant does then (one sentence, the cyclic
+   RSI of the dominant cycle from its own tool, line 4 of the note). Tested against that text as a stored example
+   only. Once it is live: test both run files on a fresh free account, and bring the rest of the API half in line
+   with the public API skill of that day (the table's column "PRO features" for Free is older than the product:
+   the ranks answer on Free).
 7. **Reading a strong score against price.** Settled on 25 Dec 2026: for the reader's own dataset the projected series
    carries the closes (tested); for a market by id the assistant asks the reader one question. A derived fact about
    price in the answers would make the question unnecessary; it is asked of the product.

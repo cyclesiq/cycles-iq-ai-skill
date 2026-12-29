@@ -91,6 +91,13 @@ show it under `spending` (`limitEur`, `limitTokens`, `usedTokens`, `usedEur`, `p
 | Pay as you go | a Cycles IQ account; booked on the API page of the app (app.cyclesiq.com, Account > API) | 300 | 20,000 (safety cap) | none; billed per token, capped by your own spending limit (default 50 EUR a month) | yes | 50 | 50 |
 | Scale | by agreement | 1,500 | 100,000 (safety cap) | none | yes | 500 | 100 |
 
+The consensus score (`CycleConsensus/calculate`, the tool `consensus_score`, the scan's `includeConsensus`) comes
+with the trial and with every plan except Free. On Free the consensus route and the tool answer `403` with
+`"group":"consensus"`, and a scan with `includeConsensus=true` answers `200` with all its cycles, without the field
+`consensus`; its `license` text ends with a sentence that says so. The scan, its ranks and stability scores, the
+projection and the cyclic RSI answer on Free as in the trial. In the application the Free plan analyzes a file of
+the user's own closes: ten analyses a day, three datasets of up to 5,000 bars.
+
 PRO features: `dominantPeakFinder`, `CycleSpectrumPeakFinder` (`useStability` is open to every plan since 8 October
 2026). Market data is part of no plan: the symbol search, the analyses of markets by id and the raw
 bars need the feature `MarketDataAccess`, granted on request to known customers (one rule for the REST API
@@ -103,7 +110,7 @@ hard-coding them.
 |---|---|---|
 | `400` | Bad input (too few values, body and `datasetid` together, bad name). Body is a `ProblemDetails` object | Fix the request |
 | `401` | No valid key or sign-in | Check the header; sign up if you have no account |
-| `403` with a message | The route or feature is not part of your plan (a market id or the symbol search without `MarketDataAccess`, raw bars, another user's dataset, streams) | Retrying does not help; the message says what to do |
+| `403` with a message | The route or feature is not part of your plan (the consensus score on the Free plan, where the body carries `"group":"consensus"`; a market id or the symbol search without `MarketDataAccess`, raw bars, another user's dataset, streams) | Retrying does not help; the message says what to do |
 | `404` | `datasetid` names no dataset of yours, or the window is empty | Check `GET /api/datasets` |
 | `429` with `Retry-After` | A limit: the speed, the day, or the allowance of the month or the trial; the body names the plan, the limit and `upgradeUrl` | Wait the given seconds; a long `Retry-After` means the allowance, not a burst |
 
