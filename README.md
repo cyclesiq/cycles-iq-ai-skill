@@ -33,8 +33,7 @@ Put your own market in the place of the S&P 500.
 
 The engine analyzes the daily closes you bring. Your assistant will ask you for them: a dataset you have loaded in
 the Cycles IQ application, a file with a date and a close in every row, or another data connection of your assistant.
-The engine has no free market data. Finding a market by its name needs the feature market data, which not every
-account has.
+Finding a market by its name needs the feature market data, which not every account has.
 
 ## The guide and the plugin
 
