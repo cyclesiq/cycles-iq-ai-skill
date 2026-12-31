@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cycles IQ AI guide</title>
+<meta name="description" content="Text files your AI assistant reads to analyze a market by the rules of the book Decoding the Hidden Market Rhythm, Part 3. Nothing is installed.">
+<style>
+  :root { --ink: #201e1d; --grey: #605d5d; --ground: #f3f2f2; --surface: #eae9e9; --cobalt: #1364ce; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #eceae7; --grey: #b5b1b1; --ground: #121212; --surface: #1e1e1e; --cobalt: #4d8fe6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink);
+         font: 17px/1.55 Archivo, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; font-weight: 800; line-height: 1.2; margin: 0 0 1rem; }
+  h2 { font-size: 1.3rem; font-weight: 800; margin: 2.5rem 0 .75rem; }
+  p, ul, table { margin: 0 0 1rem; }
+  a { color: var(--cobalt); }
+  .status { color: var(--grey); border-left: 3px solid var(--surface); padding-left: .9rem; }
+  .say { background: var(--surface); border-left: 3px solid var(--cobalt); padding: .9rem 1rem; font-weight: 600;
+         overflow-wrap: anywhere; }
+  code { font-family: Consolas, "SF Mono", Menlo, monospace; font-size: .92em; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; }
+  td { vertical-align: top; padding: .35rem .9rem .35rem 0; border-top: 1px solid var(--surface); }
+  td:first-child { white-space: nowrap; }
+  @media (max-width: 34rem) { td { display: block; border-top: 0; padding: 0 0 .1rem; }
+                              td:first-child { border-top: 1px solid var(--surface); padding-top: .5rem; white-space: normal; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>The Cycles IQ AI guide</h1>
+
+<p>Text files for your AI assistant, from Lars von Thienen's book <em>Decoding the Hidden Market Rhythm, Part 3: From
+Detecting Cycles to Trusting Them</em>. Your assistant reads a file when you ask it to. Nothing is installed.</p>
+
+<p>The book says why. The guide takes your assistant through a first analysis by the book's rules.</p>
+
+<p class="status">Status: the book is in preparation for print. The guide is open ahead of it. The companion
+repository opens when the book is published.</p>
+
+<h2 id="start-here">Start here</h2>
+
+<p><strong>1. Connect your assistant to the Cycles IQ engine.</strong></p>
+
+<ul>
+  <li>In Claude: add the Cycles IQ plugin from Claude's directory. It brings the connection to the engine and a skill
+  for cycle analysis.</li>
+  <li>In any other assistant that speaks MCP, the standard by which an assistant uses an outside tool: add
+  <code>https://api.cyclesiq.com/mcp</code> as a connector.</li>
+</ul>
+
+<p>Sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com. Never type a key into a chat.</p>
+
+<p><strong>2. Tell your assistant:</strong></p>
+
+<p class="say">Read guide.cyclesiq.com/first-run.md, ask me its questions, and follow it.</p>
+
+<p>It will ask you four short questions and take you through one market: the cycles, the dominant cycle, the window of
+its next turn, the vote of the cycles, and a note for your journal.</p>
+
+<p>If you want no questions:</p>
+
+<p class="say">Read guide.cyclesiq.com/first-look.md and follow it for the S&amp;P 500.</p>
+
+<p>Put your own market in the place of the S&amp;P 500.</p>
+
+<p>The engine analyzes the daily closes you bring. Your assistant will ask you for them: a dataset you have loaded in
+the Cycles IQ application, a file with a date and a close in every row, or another data connection of your assistant.
+Finding a market by its name needs the feature market data, which not every account has.</p>
+
+<h2>The guide and the plugin</h2>
+
+<p>The plugin's skill works by itself. Whenever you ask your assistant about cycles, it knows which tool answers which
+question and how to read each number.</p>
+
+<p>The guide does nothing by itself. It is read when you ask for one of its files. It adds what the plugin does not
+carry: the first run with its questions and its note for your journal, the rules of the book on one page, and the
+chapters that are about understanding a market more than about a number.</p>
+
+<p>An assistant that has the connection to the engine but no plugin can work from the guide alone. Tell it to read
+<a href="rules.md">rules.md</a> first.</p>
+
+<h2>What is inside</h2>
+
+<table>
+  <tr><td><a href="first-run.md">first-run.md</a></td><td>the first run, with four questions</td></tr>
+  <tr><td><a href="first-look.md">first-look.md</a></td><td>the short run, without the four questions</td></tr>
+  <tr><td><a href="rules.md">rules.md</a></td><td>the rules of the book on one page, with the engine's tools and fields</td></tr>
+  <tr><td><a href="chapters/why-cycles.md">chapters/why-cycles.md</a></td><td>Cycles in seconds: what a cycle is, and the trap</td></tr>
+  <tr><td><a href="chapters/technical-analysis.md">chapters/technical-analysis.md</a></td><td>Better technical analysis with cycles</td></tr>
+  <tr><td><a href="chapters/testing.md">chapters/testing.md</a></td><td>Before you trust a peak</td></tr>
+  <tr><td><a href="chapters/chips-2026.md">chapters/chips-2026.md</a></td><td>What the cycles saw in chips</td></tr>
+  <tr><td><a href="chapters/bitcoin-dance.md">chapters/bitcoin-dance.md</a></td><td>The Bitcoin dance</td></tr>
+  <tr><td><a href="chapters/cyclic-channels.md">chapters/cyclic-channels.md</a></td><td>Hurst's envelope rebuilt: dynamic cyclic channels</td></tr>
+  <tr><td><a href="chapters/recommendations.md">chapters/recommendations.md</a></td><td>My recommendations</td></tr>
+  <tr><td><a href="chapters/what-next.md">chapters/what-next.md</a></td><td>What you can do next</td></tr>
+</table>
+
+<p>Each chapter file holds the rules of one chapter and names the sections of the book for the reasoning.</p>
+
+<h2>What it does not do</h2>
+
+<p>It does not tell you to buy, to sell or to hold. It gives no price, no target, no stop and no position size. A cycle
+gives a window in time for a turn. The engine measures, and the reading is yours.</p>
+
+<h2>If you write code</h2>
+
+<p>The routes of the cycles API, code examples and the guides to its fields are in the developer API skill:
+<a href="https://github.com/cyclesiq/cycle-api-skill">github.com/cyclesiq/cycle-api-skill</a>. The documentation is at
+api.cyclesiq.com/apidocs.</p>
+
+<h2>The book and its companion</h2>
+
+<p>The reasoning behind every rule is in the book. The settings of every scan, the results of every test and the scripts
+behind the figures are in the companion repository:
+<a href="https://github.com/cyclesiq/cycles-book-companion">github.com/cyclesiq/cycles-book-companion</a>.</p>
+
+<p>The files of this guide are kept at
+<a href="https://github.com/cyclesiq/cycles-iq-ai-skill">github.com/cyclesiq/cycles-iq-ai-skill</a>.</p>
+
+<h2>Licence</h2>
+
+<p>Creative Commons Attribution 4.0 International (CC BY 4.0), see <a href="LICENSE.md">LICENSE.md</a>.</p>
+
+</main>
+</body>
+</html>

@@ -29,6 +29,13 @@ carries a copy of `chapters/technical-analysis.md` and `chapters/testing.md`.
 
 The pages on the routes of the cycles API are in the developer API skill, not here.
 
+## The page
+
+The files are also served as a web page, from this repository itself. `index.html` is that page's start: it says
+the same as `README.md` and links every file, so that an assistant that opens the page finds each file by a link.
+When `README.md` changes, `index.html` changes with it. The empty file `.nojekyll` makes the page serve every
+text file as it is, under its own name.
+
 ## The start of a run
 
 Both run files start with a check of the connection. An assistant without the tools of the Cycles IQ connection
