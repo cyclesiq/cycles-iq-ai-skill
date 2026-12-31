@@ -28,7 +28,7 @@ Call the tool that shows the account's limits once. It says whether the account 
 
 - **My own data. This comes first.** A file of daily closes that I have on my computer and give to this chat: an export from my broker or my charting software, a CSV, with a date and a close in every row, about five years of them (three at least). Or a dataset I have already loaded in the Cycles IQ application: ask for its name, or look it up with the tool that lists the account's datasets, and scan it by its name.
 - **A data tool in this chat.** A data connection, any other market-data tool you have, or, if you can run code, the download of a whole file of daily closes from a data service. One easy example is the free FRED connection of the Federal Reserve Bank of St. Louis (stock indices, oil, interest rates, exchange rates). Name the source and the series you would take. The fetch is my own use of that service, under its terms.
-- **If I have none of these,** tell me the short way: add a free data connection to this chat, for example FRED's, and ask again.
+- **If I have none of these,** tell me the two ways out, by name. The short way: add a free data connection to this chat, for example FRED's, and ask again. The other way: market data in Cycles IQ itself, the feature MarketDataAccess. With it the engine opens a market by its name and no closes are needed. It is not part of a plan; it is given on request, and marketzeitgeist.com/docs/market-data says how.
 
 Never take closes from memory, and never piece them together from the text of search results. Every close comes from a tool or a file, with its date. A cycle measured on invented or patchy closes is worth nothing.
 
