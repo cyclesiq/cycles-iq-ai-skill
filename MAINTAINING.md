@@ -35,7 +35,10 @@ questions can each be picked, and they can differ. A file is read only when the 
   worked into the examples, and the Free plan's answer for the consensus) went as a list to the product's side on
   31 Dec 2026. The two run files keep the Free plan's case in their own words.
 - **Still here until the plugins carry them:** `chapters/technical-analysis.md` and `chapters/testing.md`. They
-  leave after the plugins have them (after OpenAI's approval).
+  leave after the plugins have them (after OpenAI's approval). Since 31 Dec 2026 the developer API skill carries a
+  copy of both (its version 1.0.22, taken from this branch at 1d3b0ac, with the credit line). **When one of the two
+  files changes here, tell the product's side in the same round:** a chapter then changes in the guide, in both
+  plugins and in the developer skill together.
 
 Everything that left is in this repository's history (the branch `main` before the guide, commit 0bc2a5f). Keep that
 commit reachable: merge the guide without rewriting history. The product's side takes the wording of the book's
