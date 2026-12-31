@@ -13,7 +13,8 @@ The book says why. The guide takes your assistant through a first analysis by th
 
 - In Claude: add the Cycles IQ plugin from Claude's directory. It brings the connection to the engine and a skill for
   cycle analysis.
-- In any other assistant that speaks MCP: add `https://api.cyclesiq.com/mcp` as a connector.
+- In any other assistant that speaks MCP, the standard by which an assistant uses an outside tool: add
+  `https://api.cyclesiq.com/mcp` as a connector.
 
 Sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com. Never type a key into a chat.
 
@@ -32,7 +33,8 @@ Put your own market in the place of the S&P 500.
 
 The engine analyzes the daily closes you bring. Your assistant will ask you for them: a dataset you have loaded in
 the Cycles IQ application, a file with a date and a close in every row, or another data connection of your assistant.
-Markets by their id need the feature market data, which an account gets on request.
+The engine has no free market data. Finding a market by its name needs the feature market data, which not every
+account has.
 
 ## The guide and the plugin
 
@@ -43,13 +45,14 @@ The guide does nothing by itself. It is read when you ask for one of its files. 
 carry: the first run with its questions and its note for your journal, the rules of the book on one page, and the
 chapters that are about understanding a market more than about a number.
 
-An assistant without the plugin can work from the guide alone. Tell it to read `rules.md` first.
+An assistant that has the connection to the engine but no plugin can work from the guide alone. Tell it to read
+`rules.md` first.
 
 ## What is inside
 
 ```
 first-run.md      the first run, with four questions
-first-look.md     the short run, one question at most
+first-look.md     the short run, without the four questions
 rules.md          the rules of the book on one page, with the engine's tools and fields
 chapters/         the rules of single chapters, each with the sections of the book for the reasoning
 ├── why-cycles.md           Cycles in seconds: what a cycle is, and the trap

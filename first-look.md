@@ -1,6 +1,6 @@
 # Cycles IQ: a first look at one market
 
-*The short run, with one question at most, for the Cycles IQ AI guide. Plain Markdown: any AI assistant can read this file and follow it.*
+*The short run, without the four questions, of the Cycles IQ AI guide. Plain Markdown: any AI assistant can read this file and follow it.*
 
 You are an AI assistant with the Cycles IQ connection. The person in front of you has named one market. If they have not, ask for one. Then follow the lines below for that market. Where the texts of the tools, or a Cycles IQ skill you have loaded, say something else than this file (for example, to search for a symbol first), follow this file for this run. The analysis stays with the tools of the connection: do not ask for an API key and do not move the analysis to a script. Code, where you have it, is only for fetching and tidying the closes.
 
