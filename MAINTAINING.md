@@ -42,6 +42,10 @@ reader's own file of closes and through a free data connection. Both files gave 
 window of the next turn and the same reading of the score in every run. The number of closes moves the score, so the
 files ask for about 1,200 closes. Without a code tool the assistant counts the date of a turn itself and says so.
 
+The start sentence of the book ("Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill, ask me its
+questions, and follow it.") was tested on 31 Dec 2026 in Claude and in ChatGPT. With the connection, both read the
+file and asked the first question. Without it, Claude did not start the run and said how the connection is added.
+
 ## Version
 
 0.10.1 (31 Dec 2026): public ahead of the book. 1.0.0 is the version published with the book.
