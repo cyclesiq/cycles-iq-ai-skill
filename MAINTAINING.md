@@ -1,83 +1,70 @@
-# Maintaining the Cycles IQ AI skill
+# Maintaining the Cycles IQ AI guide
 
-One skill, two halves, three sources. This page says where each part comes from and what is open before the
-repository goes public. Set up on 19 Nov 2026.
+A guide of text files that a reader's assistant opens when asked. It is not an installable skill any more (the
+author, 31 Dec 2026: "guide, yes"). This page says what lives where, where each file comes from, and what is open
+before the repository goes public.
 
-## The parts and their sources
+## Three homes
+
+| What | Where | Loads |
+|---|---|---|
+| The plugin "Cycles IQ" with the skill `cycle-analysis` | `cyclesiq/cycles-iq-plugin` (Claude's directory; the ChatGPT side in OpenAI's review) | by itself, whenever the user asks about cycles |
+| This guide | `cyclesiq/cycles-iq-ai-skill` | only when the user asks for a file |
+| The developer API skill | `cyclesiq/cycle-api-skill` | for readers who write code: routes, code examples, field guides |
+
+Why a guide and not a second skill: an assistant picks a skill by its description. Two skills that claim the same
+questions can each be picked, and they can differ. A file is read only when the user asks for it.
+
+## The files and their sources
 
 | Part | Files | Source | How to refresh |
 |---|---|---|---|
-| The rules and the index | `skills/cycles-iq/SKILL.md` | written here | by hand, when a rule of the book changes |
-| The API half | `skills/cycles-iq/references/api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`, `crsi-signals.md` | the public API skill `cyclesiq/cycle-api-skill`, version 1.0.14 (`api.md` is its `SKILL.md` without the frontmatter) | when the API releases: take the changed passages over by hand and keep the differences listed below |
-| The book half | `skills/cycles-iq/references/book/*.md` | the book's chapters, distilled in the book folder (`/book-skill` there) | run `/book-skill` in the book folder, then its `sync_cycles_iq.py` |
-| The first run | `first-run.md`, `first-look.md` at the root, and their copies in `skills/cycles-iq/` (an installed skill carries only that folder; the root files are the masters, copy them after every change) | written for the chapter "What you can do next", tested on the live MCP connection on 13 to 15 Nov 2026; this repository is their home now | by hand; test every change on the live connection |
+| The first run | `first-run.md`, `first-look.md` | written here for the chapter "What you can do next"; tested on the live MCP connection | by hand; test every change on the live connection. Tell the plugin's side when `first-run.md` changes in substance: the same onboarding is planned for the plugins |
+| The rules | `rules.md` | the sixteen rules, written here from the book | by hand, when a rule of the book changes |
+| The chapters | `chapters/*.md` | the book's chapters, distilled in the book folder (`/book-skill` there) | run `/book-skill` in the book folder, then its sync tool |
 
-## Where the API half differs from the public API skill 1.0.14
+## What left on 31 Dec 2026, and where it is now
 
-The book's rules win where the two differed. Changed on 19 Nov 2026:
+- **The install option:** `.claude-plugin/`, the README section "Install it as a skill", `skills/cycles-iq/SKILL.md`
+  with the front matter that made it load by itself, and the copies of the two run files inside the skill folder.
+  The package name `cycles-iq` is the live plugin's name.
+- **Six chapters the plugin carries:** `consensus-score`, `consensus-in-practice`, `cycle-rank`, `stability-score`,
+  `cyclic-rsi`, `scanner-framework`. Their rules stand in `rules.md` (rules 2 to 12) in short.
+- **The API pages:** `api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`,
+  `crsi-signals.md`. They live in the developer API skill. What only these copies held (the book's reading rules
+  worked into the examples, and the Free plan's answer for the consensus) went as a list to the product's side on
+  31 Dec 2026. The two run files keep the Free plan's case in their own words.
+- **Still here until the plugins carry them:** `chapters/technical-analysis.md` and `chapters/testing.md`. They
+  leave after the plugins have them (after OpenAI's approval).
 
-- **The dominant cycle** is chosen by the Rank and the Stability Score (ranked 1, unless below 0.4), never by
-  strength: the workflows in `api.md`, the reading note in `endpoints.md`, the examples in three languages.
-- **No Rank is no Rank:** where the ranking did not run, the text no longer says "rank by strength".
-- **The Bartels score** is called a filter up front, not "statistical significance".
-- **A projection** is read for the next turn only, as a window in time.
-- **The consensus:** the introduction, "How to read the score" and "Rules for use" of `consensus-guide.md` are
-  rewritten on the book's reading (a window, a floor or a ceiling; read against price; quiet within 20, leaning up to
-  60, strong beyond). Out: "The Predictive Edge", "Use Cases by Analyst Type", "Validation Summary" with their
-  test numbers and their words on entries, exits and hedging.
-- **The cyclic RSI's value** from -3 to +3 is described by its bands, not as bearish to bullish.
-- **The examples** scan 30 to 400 bars on 1,200 bars, with the stability scores and the ranking switched on.
-- **The pointer to the cycle-tools skill set** is out.
+Everything that left is in this repository's history (the branch `main` before the guide, commit 0bc2a5f).
 
 ## Open before the repository goes public
 
-1. **Where the closes come from.** Settled on 25 Dec 2026 (the author: no free market data): the run files, `SKILL.md`
-   and the README say that the reader brings the closes (a dataset in the application, another data connection, a
-   file), and that markets by id need the feature market data. Open in the product, not here: the upload of a file on
-   the Free plan, a shorter form for storing a dataset through MCP (1,200 bars are one call of about 48,000
-   characters today), and whether a small set of markets becomes free. Bring the three files to that state when it
-   is decided.
-2. **The Rank on the free plan.** `api.md` says that the ranking of the dominant peaks needs the PRO features (the
-   trial, Pay as you go, Scale). The book's free plan keeps the cycle analysis, and its rule for the dominant cycle
-   needs the Rank. Settle it in the product, then here.
-3. **The length of the cyclic RSI inside the consensus.** The consensus route gives the cyclic RSI half its source
-   cycle as the length, so its RSI runs over a quarter of that cycle. `crsi-signals.md` calls this the consensus's own
-   setting. Confirm that it is intended.
-4. **The licence.** Today: MIT for the API half, CC BY 4.0 for the rules of the book. One licence for all of it would
-   be simpler.
-5. **The public API skill.** `cyclesiq/cycle-api-skill` keeps working for its users. Decide whether it gets a
-   pointer to this skill, or is renamed into it.
-6. **The consensus on the free plan.** The book says that the free plan, after the free trial, has no consensus
-   score. `api.md` lists no such limit for the Free plan. The product's side recommends to leave the consensus open
-   over the API and the connector (28 Dec 2026): the book promises less, nobody complains about more. So the two
-   may differ here on purpose; say it in one line when that is decided.
-   **The trial (28 Dec 2026):** 14 days, 60 calls a minute, 2,500 calls in all, for accounts from 30 December 2026;
-   the book names no number of days any more ("during your free trial"). `api.md` and `endpoints.md` carry the new
-   numbers from the product's brief of that day; the plan's label in the answers of `my_limits`, the stored datasets
-   and the streams of the trial are not checked against the live product yet. Check them once the change is live,
-   together with what the Free plan opens in the application.
-   **The Free plan as decided on 28 Dec 2026 (not live on 29 Dec; it goes live with the product's publish):** no
-   consensus score on Free on any way; the exact answers are in `api.md` under the table of plans, taken from the
-   product's text of 28 Dec 2026, and the two run files say what an assistant does then (one sentence, the cyclic
-   RSI of the dominant cycle from its own tool, line 4 of the note). Tested against that text as a stored example
-   only. Once it is live: test both run files on a fresh free account, and bring the rest of the API half in line
-   with the public API skill of that day (the table's column "PRO features" for Free is older than the product:
-   the ranks answer on Free).
-7. **Reading a strong score against price.** Settled on 25 Dec 2026: for the reader's own dataset the projected series
-   carries the closes (tested); for a market by id the assistant asks the reader one question. A derived fact about
-   price in the answers would make the question unnecessary; it is asked of the product.
-8. **A last test** on the live MCP connection with a fresh free account: both first-run files, and three questions
-   outside them.
+1. **The author's read** of the README, `rules.md` and the new sentences of the book.
+2. **The order before print.** The book prints: "Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill,
+   ask me its questions, and follow it." That works only when the repository is public. So: public, then one test
+   each in Claude and in ChatGPT with the printed sentence (does the assistant open the file from that address), then
+   the print files.
+3. **The repository's name** still says "skill". A new name is cheap before print and not after.
+4. **The Free plan live:** test both run files on a fresh free account (the consensus refusal was tested against a
+   stored example only, 29 Dec 2026).
+5. **The plugin installed and a run file read:** test that the run follows the file where the plugin's skill says
+   something else (the plugin's skill suggests the explorer first; the run files scan with the ranking and the
+   consensus along). Both run files say that they win for the run.
+6. **The length of the cyclic RSI inside the consensus** (half the source cycle, so its RSI runs over a quarter):
+   asked of the product, not settled.
+7. **`chapters/what-next.md`** is distilled again after the book's sentences on the guide and the plugin are in.
 
 ## Version
 
 0.9.0: prepared with the book's final reading copy of 19 Nov 2026. 0.9.1 (25 Dec 2026): the book half on the finalized
-book (the chapter on the chip index in, the Bitcoin chapter's end), the run files rewritten for a reader who brings
-the closes. 1.0.0 is the version published with the book.
+book, the run files rewritten for a reader who brings the closes. 0.10.0 (31 Dec 2026, branch `guide`): a guide, not
+an installable skill. 1.0.0 is the version published with the book.
 
 ## Tested on 19 Nov 2026
 
-A fresh reader with nothing but this skill answered eight questions the book answers (the dominant cycle among three,
+A fresh reader with nothing but the skill of that day (rules, API pages and all fourteen chapters) answered eight questions the book answers (the dominant cycle among three,
 a high Bartels score with a low Stability Score, a score of -82 with price already falling, the length for the RSI and
 for the cyclic RSI route, three turning dates and a price target, no Rank on the free plan, natural gas and the
 calendar, a score of +85 and "is today the low"). All eight came back as the book reads them. The contradictions it
