@@ -8,7 +8,7 @@ repository goes public. Set up on 19 Nov 2026.
 | Part | Files | Source | How to refresh |
 |---|---|---|---|
 | The rules and the index | `skills/cycles-iq/SKILL.md` | written here | by hand, when a rule of the book changes |
-| The API half | `skills/cycles-iq/references/api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`, `crsi-signals.md` | the public API skill `whentotrade/cycle-api-skill`, version 1.0.14 (`api.md` is its `SKILL.md` without the frontmatter) | when the API releases: take the changed passages over by hand and keep the differences listed below |
+| The API half | `skills/cycles-iq/references/api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`, `crsi-signals.md` | the public API skill `cyclesiq/cycle-api-skill`, version 1.0.14 (`api.md` is its `SKILL.md` without the frontmatter) | when the API releases: take the changed passages over by hand and keep the differences listed below |
 | The book half | `skills/cycles-iq/references/book/*.md` | the book's chapters, distilled in the book folder (`/book-skill` there) | run `/book-skill` in the book folder, then its `sync_cycles_iq.py` |
 | The first run | `first-run.md`, `first-look.md` at the root, and their copies in `skills/cycles-iq/` (an installed skill carries only that folder; the root files are the masters, copy them after every change) | written for the chapter "What you can do next", tested on the live MCP connection on 13 to 15 Nov 2026; this repository is their home now | by hand; test every change on the live connection |
 
@@ -45,7 +45,7 @@ The book's rules win where the two differed. Changed on 19 Nov 2026:
    setting. Confirm that it is intended.
 4. **The licence.** Today: MIT for the API half, CC BY 4.0 for the rules of the book. One licence for all of it would
    be simpler.
-5. **The public API skill.** `whentotrade/cycle-api-skill` keeps working for its users. Decide whether it gets a
+5. **The public API skill.** `cyclesiq/cycle-api-skill` keeps working for its users. Decide whether it gets a
    pointer to this skill, or is renamed into it.
 6. **The consensus on the free plan.** The book says that the free plan, after the free trial, has no consensus
    score. `api.md` lists no such limit for the Free plan. The product's side recommends to leave the consensus open

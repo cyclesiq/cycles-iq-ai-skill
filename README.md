@@ -11,14 +11,14 @@ The book says why. This skill applies its rules.
 
 Connect your assistant to the engine (next section). Then tell it:
 
-> Read the file first-run.md at github.com/whentotrade/cycles-iq-ai-skill, ask me its questions, and follow it.
+> Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill, ask me its questions, and follow it.
 
 It will ask you four short questions and take you through one market: the cycles, the dominant cycle, the window of
 its next turn, the vote of the cycles, and a note for your journal.
 
 If you want no questions:
 
-> Read the file first-look.md at github.com/whentotrade/cycles-iq-ai-skill and follow it for the S&P 500.
+> Read the file first-look.md at github.com/cyclesiq/cycles-iq-ai-skill and follow it for the S&P 500.
 
 Put your own market in the place of the S&P 500.
 
@@ -45,7 +45,7 @@ You create a key in the Cycles IQ application, under Account and API. Never type
 The files are plain Markdown, so any assistant that loads skill files can use them. In Claude Code:
 
 ```
-/plugin marketplace add whentotrade/cycles-iq-ai-skill
+/plugin marketplace add cyclesiq/cycles-iq-ai-skill
 /plugin install cycles-iq@cycles-iq-ai-skill
 ```
 
@@ -76,7 +76,7 @@ gives a window in time for a turn. The engine measures, and the reading is yours
 
 The reasoning behind every rule is in the book. The settings of every scan, the results of every test and the scripts
 behind the figures are in the companion repository:
-[github.com/whentotrade/cycles-book-companion](https://github.com/whentotrade/cycles-book-companion).
+[github.com/cyclesiq/cycles-book-companion](https://github.com/cyclesiq/cycles-book-companion).
 
 ## Licence
 

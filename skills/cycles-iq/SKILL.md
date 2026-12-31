@@ -90,7 +90,7 @@ read it. The book says why. This skill applies its rules. It is no substitute fo
   user brings. Ask the user where they come from: a file of daily closes or a dataset already loaded in the
   application first, a data tool in the chat (one example is FRED's connection) second. Hand them to the tools
   as plain values, as `first-run.md` says under "Where the closes come from". The list of what is open today is `markets-open.md` in the companion repository,
-  github.com/whentotrade/cycles-book-companion.
+  github.com/cyclesiq/cycles-book-companion.
 - **If the engine returns no Rank** (every `dominantRank` is 0 and the answer says the ranking was skipped), the
   plan does not include the ranking. Say so. Name no dominant cycle, and do not take the strongest in its place.
 
