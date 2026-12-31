@@ -37,7 +37,9 @@ questions can each be picked, and they can differ. A file is read only when the 
 - **Still here until the plugins carry them:** `chapters/technical-analysis.md` and `chapters/testing.md`. They
   leave after the plugins have them (after OpenAI's approval).
 
-Everything that left is in this repository's history (the branch `main` before the guide, commit 0bc2a5f).
+Everything that left is in this repository's history (the branch `main` before the guide, commit 0bc2a5f). Keep that
+commit reachable: merge the guide without rewriting history. The product's side takes the wording of the book's
+reading rules from it for the developer API skill, if the author says yes.
 
 ## Open before the repository goes public
 
@@ -47,8 +49,8 @@ Everything that left is in this repository's history (the branch `main` before t
    each in Claude and in ChatGPT with the printed sentence (does the assistant open the file from that address), then
    the print files.
 3. **The repository's name** still says "skill". A new name is cheap before print and not after.
-4. **The Free plan live:** test both run files on a fresh free account (the consensus refusal was tested against a
-   stored example only, 29 Dec 2026).
+4. **The Free plan is live** since 30 December 2026, 19:53 UTC (the product's side, 31 Dec 2026). Still to do: test
+   both run files on a free account (the consensus refusal was tested against a stored example only, 29 Dec 2026).
 5. **The plugin installed and a run file read:** test that the run follows the file where the plugin's skill says
    something else (the plugin's skill suggests the explorer first; the run files scan with the ranking and the
    consensus along). Both run files say that they win for the run.
