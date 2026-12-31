@@ -64,6 +64,12 @@ Done on 31 Dec 2026: the author's yes to the README, `rules.md` and the book's n
 changes in"); the guide merged into `main` without rewriting history; the book's chapter and glossary carry the new
 texts; `chapters/what-next.md` brought up to the chapter (the plugin in Claude, the guide).
 
+Added on 31 Dec 2026, late, on the author's question whether the guide should help with the connection: both run
+files start with a check. An assistant without the tools of the connection does not start the run; it says how the
+connection is added (Claude's directory, or the address for other assistants; the steps at
+marketzeitgeist.com/docs/getting-started) and asks for the sentence again. Not tested on an assistant without the
+connection.
+
 ## Version
 
 0.9.0: prepared with the book's final reading copy of 19 Nov 2026. 0.9.1 (25 Dec 2026): the book half on the finalized
