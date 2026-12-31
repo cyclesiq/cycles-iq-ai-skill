@@ -5,7 +5,7 @@ Detecting Cycles to Trusting Them*. Your assistant reads a file when you ask it 
 
 The book says why. The guide takes your assistant through a first analysis by the book's rules.
 
-> Status: in preparation. This repository becomes public when the book is published.
+> Status: the book is in preparation for print. The guide is open ahead of it. The companion repository opens when the book is published.
 
 ## Start here
 
