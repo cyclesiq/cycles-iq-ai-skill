@@ -46,26 +46,29 @@ reading rules from it for the developer API skill, if the author says yes.
 
 ## Open before the repository goes public
 
-1. **The author's read** of the README, `rules.md` and the new sentences of the book.
-2. **The order before print.** The book prints: "Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill,
-   ask me its questions, and follow it." That works only when the repository is public. So: public, then one test
-   each in Claude and in ChatGPT with the printed sentence (does the assistant open the file from that address), then
-   the print files.
-3. **The repository's name** still says "skill". A new name is cheap before print and not after.
-4. **The Free plan is live** since 30 December 2026, 19:53 UTC (the product's side, 31 Dec 2026). Still to do: test
+1. **The order before print.** The book prints: "Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill,
+   ask me its questions, and follow it." That works only when the repository is public. So: public (the author's
+   word), then one test each in Claude and in ChatGPT with the printed sentence (does the assistant open the file
+   from that address), then the print files.
+2. **The repository's name** still says "skill". A new name is cheap before print and not after. If the author says
+   nothing, the address stays.
+3. **The Free plan is live** since 30 December 2026, 19:53 UTC (the product's side, 31 Dec 2026). Still to do: test
    both run files on a free account (the consensus refusal was tested against a stored example only, 29 Dec 2026).
-5. **The plugin installed and a run file read:** test that the run follows the file where the plugin's skill says
+4. **The plugin installed and a run file read:** test that the run follows the file where the plugin's skill says
    something else (the plugin's skill suggests the explorer first; the run files scan with the ranking and the
    consensus along). Both run files say that they win for the run.
-6. **The length of the cyclic RSI inside the consensus** (half the source cycle, so its RSI runs over a quarter):
+5. **The length of the cyclic RSI inside the consensus** (half the source cycle, so its RSI runs over a quarter):
    asked of the product, not settled.
-7. **`chapters/what-next.md`** is distilled again after the book's sentences on the guide and the plugin are in.
+
+Done on 31 Dec 2026: the author's yes to the README, `rules.md` and the book's new sentences ("yes, set the four
+changes in"); the guide merged into `main` without rewriting history; the book's chapter and glossary carry the new
+texts; `chapters/what-next.md` brought up to the chapter (the plugin in Claude, the guide).
 
 ## Version
 
 0.9.0: prepared with the book's final reading copy of 19 Nov 2026. 0.9.1 (25 Dec 2026): the book half on the finalized
-book, the run files rewritten for a reader who brings the closes. 0.10.0 (31 Dec 2026, branch `guide`): a guide, not
-an installable skill. 1.0.0 is the version published with the book.
+book, the run files rewritten for a reader who brings the closes. 0.10.0 (31 Dec 2026): a guide, not an installable skill; on `main` since that evening, on the
+author's yes. 1.0.0 is the version published with the book.
 
 ## Tested on 19 Nov 2026
 

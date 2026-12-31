@@ -1,6 +1,6 @@
 # What you can do next
 
-*From the book, chapter "What you can do next". source-hash 7271b32f757d*
+*From the book, chapter "What you can do next". source-hash aeda7626206a*
 
 ## In short
 The order of a first analysis of one market, and the three ways to reach the engine.
@@ -10,6 +10,8 @@ The order of a first analysis of one market, and the three ways to reach the eng
 - **The free plan:** during the free trial everything is open, the consensus score and the projection included. After that it stays for good, with the cycle analysis and the projection, without the consensus score and the watchlists.
 - **The API:** for the developer, documented at api.cyclesiq.com/apidocs. The key is created in the application.
 - **The MCP connection:** for AI agents, at api.cyclesiq.com/mcp, signed in with the Cycles IQ account.
+- **The plugin:** in Claude, the Cycles IQ plugin from Claude's directory brings the connection and a skill that reads the engine's numbers by the rules of the book.
+- **The guide:** these text files. An assistant reads one when the user asks. Nothing is installed.
 
 ## Rules
 1. Start with one market the user knows well.
