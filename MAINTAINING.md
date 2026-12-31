@@ -49,9 +49,17 @@ reader's own file of closes and through a free data connection. Both files gave 
 window of the next turn and the same reading of the score in every run. The number of closes moves the score, so the
 files ask for about 1,200 closes. Without a code tool the assistant counts the date of a turn itself and says so.
 
-The start sentence of the book ("Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill, ask me its
-questions, and follow it.") was tested on 31 Dec 2026 in Claude and in ChatGPT. With the connection, both read the
-file and asked the first question. Without it, Claude did not start the run and said how the connection is added.
+The start sentence of the book ("Read https://guide.cyclesiq.com/first-run.md, ask me its questions, and follow
+it.") was tested on 31 Dec 2026 in Claude and in ChatGPT. With the connection, both read the file and asked the
+first question. Without it, Claude did not start the run and said how the connection is added.
+
+The address is written in full, with `https://` in front. ChatGPT opened the file only in that form: the same
+address without `https://` was refused three times out of three ("URL is not accessible via this tool"). Claude
+read both forms. So no page of the guide and no text that names it gives the address in the short form inside a
+sentence for an assistant.
+
+The files are kept at github.com/cyclesiq/cycles-iq-ai-skill, and the older sentence with that address keeps
+working.
 
 ## Version
 

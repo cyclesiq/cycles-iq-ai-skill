@@ -20,14 +20,16 @@ Sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com. Ne
 
 **2. Tell your assistant:**
 
-> Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill, ask me its questions, and follow it.
+> Read https://guide.cyclesiq.com/first-run.md, ask me its questions, and follow it.
 
 It will ask you four short questions and take you through one market: the cycles, the dominant cycle, the window of
 its next turn, the vote of the cycles, and a note for your journal.
 
 If you want no questions:
 
-> Read the file first-look.md at github.com/cyclesiq/cycles-iq-ai-skill and follow it for the S&P 500.
+> Read https://guide.cyclesiq.com/first-look.md and follow it for the S&P 500.
+
+Type the address in full, with `https://` in front. Some assistants open an address only when it is written out like this.
 
 Put your own market in the place of the S&P 500.
 
