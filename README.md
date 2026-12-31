@@ -1,15 +1,24 @@
-# The Cycles IQ AI skill
+# The Cycles IQ AI guide
 
-A small set of text files for your AI assistant. They teach it two things in one place: how to use the Cycles IQ
-engine, and how to read its numbers the way Lars von Thienen's book on market cycles does.
+Text files for your AI assistant, from Lars von Thienen's book *Decoding the Hidden Market Rhythm, Part 3: From
+Detecting Cycles to Trusting Them*. Your assistant reads a file when you ask it to. Nothing is installed.
 
-The book says why. This skill applies its rules.
+The book says why. The guide takes your assistant through a first analysis by the book's rules.
 
 > Status: in preparation. This repository becomes public when the book is published.
 
 ## Start here
 
-Connect your assistant to the engine (next section). Then tell it:
+**1. Connect your assistant to the Cycles IQ engine.**
+
+- In Claude: add the Cycles IQ plugin from Claude's directory. It brings the connection to the engine and a skill for
+  cycle analysis.
+- In any other assistant that speaks MCP, the standard by which an assistant uses an outside tool: add
+  `https://api.cyclesiq.com/mcp` as a connector.
+
+Sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com. Never type a key into a chat.
+
+**2. Tell your assistant:**
 
 > Read the file first-run.md at github.com/cyclesiq/cycles-iq-ai-skill, ask me its questions, and follow it.
 
@@ -24,53 +33,47 @@ Put your own market in the place of the S&P 500.
 
 The engine analyzes the daily closes you bring. Your assistant will ask you for them: a dataset you have loaded in
 the Cycles IQ application, a file with a date and a close in every row, or another data connection of your assistant.
-Markets by their id need the feature market data, which an account gets on request.
+Finding a market by its name needs the feature market data, which not every account has.
 
-## Connect your assistant to the engine
+## The guide and the plugin
 
-The engine is reached through MCP, a standard that lets an AI assistant use an outside tool.
+The plugin's skill works by itself. Whenever you ask your assistant about cycles, it knows which tool answers which
+question and how to read each number.
 
-- Add `https://api.cyclesiq.com/mcp` as a connector in Claude, ChatGPT or any other assistant that speaks MCP, and
-  sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com.
-- In Claude Code, with a key instead of the sign-in:
+The guide does nothing by itself. It is read when you ask for one of its files. It adds what the plugin does not
+carry: the first run with its questions and its note for your journal, the rules of the book on one page, and the
+chapters that are about understanding a market more than about a number.
 
-```
-claude mcp add --transport http cycles-iq https://api.cyclesiq.com/mcp --header "X-API-Key: <key>"
-```
-
-You create a key in the Cycles IQ application, under Account and API. Never type your key into a chat.
-
-## Install it as a skill
-
-The files are plain Markdown, so any assistant that loads skill files can use them. In Claude Code:
-
-```
-/plugin marketplace add cyclesiq/cycles-iq-ai-skill
-/plugin install cycles-iq@cycles-iq-ai-skill
-```
+An assistant that has the connection to the engine but no plugin can work from the guide alone. Tell it to read
+`rules.md` first.
 
 ## What is inside
 
 ```
-first-run.md                     the first run, with four questions
-first-look.md                    the short run, one question at most
-skills/cycles-iq/
-├── SKILL.md                     where to start, the rules, how to call the engine, the index
-├── first-run.md, first-look.md  the same two files, for an assistant that has only this folder
-└── references/
-    ├── api.md                   supplying data, plans and limits, MCP, routes, answers, pitfalls
-    ├── endpoints.md             every public route
-    ├── request-examples.md      curl, Python, JavaScript, C#
-    ├── phase-guide.md           phase strings and phase scores
-    ├── consensus-guide.md       the consensus route: request, fields, formula, reading
-    ├── crsi-signals.md          how the engine derives the state of the cyclic RSI
-    └── book/                    the rules of the book, one file per chapter
+first-run.md      the first run, with four questions
+first-look.md     the short run, without the four questions
+rules.md          the rules of the book on one page, with the engine's tools and fields
+chapters/         the rules of single chapters, each with the sections of the book for the reasoning
+├── why-cycles.md           Cycles in seconds: what a cycle is, and the trap
+├── technical-analysis.md   Better technical analysis with cycles
+├── testing.md              Before you trust a peak
+├── chips-2026.md           What the cycles saw in chips
+├── bitcoin-dance.md        The Bitcoin dance
+├── cyclic-channels.md      Hurst's envelope rebuilt: dynamic cyclic channels
+├── recommendations.md      My recommendations
+└── what-next.md            What you can do next
 ```
 
 ## What it does not do
 
 It does not tell you to buy, to sell or to hold. It gives no price, no target, no stop and no position size. A cycle
 gives a window in time for a turn. The engine measures, and the reading is yours.
+
+## If you write code
+
+The routes of the cycles API, code examples and the guides to its fields are in the developer API skill:
+[github.com/cyclesiq/cycle-api-skill](https://github.com/cyclesiq/cycle-api-skill). The documentation is at
+api.cyclesiq.com/apidocs.
 
 ## The book and its companion
 
@@ -80,7 +83,4 @@ behind the figures are in the companion repository:
 
 ## Licence
 
-- The API half (`references/api.md`, `endpoints.md`, `request-examples.md`, `phase-guide.md`, `consensus-guide.md`,
-  `crsi-signals.md`) and every code example: MIT, see [LICENSE](LICENSE).
-- The rules of the book (`SKILL.md`, `references/book/`, `first-run.md`, `first-look.md`): Creative Commons
-  Attribution 4.0 International (CC BY 4.0), see [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+Creative Commons Attribution 4.0 International (CC BY 4.0), see [LICENSE.md](LICENSE.md).
