@@ -5,8 +5,6 @@ Detecting Cycles to Trusting Them*. Your assistant reads a file when you ask it 
 
 The book says why. The guide takes your assistant through a first analysis by the book's rules.
 
-> Status: the book is in preparation for print. The guide is open ahead of it. The companion repository opens when the book is published.
-
 ## Start here
 
 **1. Connect your assistant to the Cycles IQ engine.**
@@ -15,6 +13,8 @@ The book says why. The guide takes your assistant through a first analysis by th
   cycle analysis.
 - In any other assistant that speaks MCP, the standard by which an assistant uses an outside tool: add
   `https://api.cyclesiq.com/mcp` as a connector.
+
+Which assistants have a Cycles IQ plugin today: Claude. Every other assistant uses the connector.
 
 Sign in with your Cycles IQ account. An account is free, at app.cyclesiq.com. Never type a key into a chat.
 
